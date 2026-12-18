@@ -19,7 +19,11 @@
 
 ## References
 Cantalapiedra, C. P., Hernández-Plaza, A., Letunic, I., Bork, P., & Huerta-Cepas, J. (2021). eggNOG-mapper v2: functional annotation, orthology assignments, and domain prediction at the metagenomic scale. Molecular biology and evolution, 38(12), 5825-5829.
+
 Chaumeil, Pierre-Alain, et al., "GTDB-Tk v2: memory friendly classification with the genome taxonomy database." Bioinformatics 38.23 (2022): 5315-5316.
+
 Letunic, I., & Bork, P. (2024). Interactive Tree of Life (iTOL) v6: recent updates to the phylogenetic tree display and annotation tool. Nucleic acids research, 52(W1), W78-W82. 
-Perrin, A., & Rocha, E. P. C. (2021). PanACoTA: a modular tool for massive microbial comparative genomics. NAR Genom Bioinform 3: lqaa106. 
+
+Perrin, A., & Rocha, E. P. C. (2021). PanACoTA: a modular tool for massive microbial comparative genomics. NAR Genom Bioinform 3: lqaa106.
+
 lsaBGC-Pan: Salamzade, R., & Kalan, L. R. (2025). Context matters: assessing the impacts of genomic background and ecology on microbial biosynthetic gene cluster evolution. Msystems, 10(3), e01538-24.
